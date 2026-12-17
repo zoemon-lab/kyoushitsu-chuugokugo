@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'none'; form-action 'none'">
+<title>キョウシツチュウゴクゴ｜教室で、その場で使える中国語。押すと声が出る</title>
+<meta name="description" content="中国語を話す子どもや保護者と、その日から話せるフレーズ集です。あいさつ・授業・ほめる・保健室・保護者との会話・街での会話など9つの場面の100文以上に、ピンイン・カタカナのめやす・読み上げつき。大きく見せる画面、4択の練習、声調の練習、紙のカードと一覧表の印刷も。自分の言葉も足せます。">
+<meta name="theme-color" content="#b91c1c">
+<meta property="og:title" content="キョウシツチュウゴクゴ｜教室で、その場で使える中国語。押すと声が出る">
+<meta property="og:type" content="website">
+<meta property="og:description" content="中国語を話す子どもや保護者と、その日から話せるフレーズ集です。あいさつ・授業・ほめる・保健室・保護者との会話・街での会話など9つの場面の100文以上に、ピンイン・カタカナのめやす・読み上げつき。大きく見せる画面、4択の練習、声調の練習、紙のカードと一覧表の印刷も。自分の言葉も足せます。">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="キョウシツチュウゴクゴ">
+<style id="pagecss">@page{size:A4 portrait;margin:10mm}</style>
+<style>
+:root{--a:#b91c1c}
+:root{
+  --bg:#f4f6f8; --card:#fff; --text:#1f2a30; --muted:#67757d; --line:#e0e6ea; --line2:#bccad2;
+  --a3:color-mix(in srgb,var(--a) 13%,#fff); --a2:color-mix(in srgb,var(--a) 78%,#000);
+  --r:#e0453a; --b:#2f6fd6; --o:#f08a24; --g:#22a06b;
+  --shadow:0 6px 24px rgba(20,40,60,.08); --rad:18px;
+  --font:ui-rounded,"Hiragino Maru Gothic ProN","Hiragino Sans","Zen Maru Gothic","Yu Gothic UI","Meiryo",sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0f1417;--card:#181f23;--text:#e5ecef;--muted:#98a6ad;--line:#2a3439;--line2:#45535a;
+    --a3:color-mix(in srgb,var(--a) 22%,#181f23);--a2:color-mix(in srgb,var(--a) 60%,#fff);--shadow:0 6px 24px rgba(0,0,0,.4)}
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);font-size:15px;line-height:1.55}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+.hide{display:none!important}
+.wrap{max-width:1200px;margin:0 auto;padding:10px 14px calc(60px + env(safe-area-inset-bottom))}
+header.top{display:flex;align-items:center;gap:10px;padding:6px 2px 10px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:21px;cursor:pointer}
+.logo .ic{width:40px;height:40px;border-radius:12px;background:var(--a);color:#fff;display:grid;place-items:center;font-size:22px;font-weight:900;flex:none;font-family:"Hiragino Sans",sans-serif}
+.logo small{display:block;font-size:11.5px;color:var(--muted);font-weight:700}
+.hdr-r{margin-left:auto;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+nav.tabs{display:flex;gap:6px;margin:0 0 14px;overflow-x:auto;padding-bottom:2px}
+nav.tabs button{flex:none;padding:9px 15px;border-radius:999px;font-weight:800;background:var(--card);border:2px solid var(--line);color:var(--muted)}
+nav.tabs button.on{background:var(--a);border-color:var(--a);color:#fff}
+.card{background:var(--card);border-radius:var(--rad);box-shadow:var(--shadow);padding:16px 18px;margin:0 0 14px;border:1px solid var(--line)}
+.card h2{font-size:17px;margin:0 0 10px;display:flex;align-items:center;gap:4px 10px;flex-wrap:wrap}
+.card h2 .sub{font-size:12.5px;color:var(--muted);font-weight:700}
+.card h2 .r{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+.card h3{font-size:15px;margin:14px 0 6px}
+.muted{color:var(--muted)}.small{font-size:13px}.b{font-weight:800}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.lbl{font-weight:800;font-size:13.5px;margin:14px 0 6px}
+.lbl:first-child{margin-top:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 16px;border-radius:999px;font-weight:800;background:var(--a3);color:var(--a2);white-space:nowrap;transition:transform .12s}
+.btn:active{transform:scale(.96)}
+.btn.main{background:var(--a);color:#fff;box-shadow:0 8px 20px color-mix(in srgb,var(--a) 30%,transparent)}
+.btn.ghost{background:transparent;border:2px solid var(--line);color:var(--text)}
+.btn.sm{padding:6px 12px;font-size:13.5px}
+.btn.warn{background:var(--r);color:#fff}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{display:inline-flex;align-items:center;gap:4px;padding:5px 12px;border-radius:999px;background:var(--bg);font-size:14px;font-weight:800;border:2px solid var(--line);white-space:nowrap}
+.chip.on{background:var(--a);border-color:var(--a);color:#fff}
+.chip.sm{padding:3px 9px;font-size:12.5px}
+.seg{display:inline-flex;background:var(--bg);border-radius:12px;padding:3px;gap:2px;flex-wrap:wrap;border:1px solid var(--line)}
+.seg button{padding:6px 11px;border-radius:9px;font-weight:800;font-size:13.5px;color:var(--muted)}
+.seg button.on{background:var(--card);color:var(--a2);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.inp{border:2px solid var(--line);border-radius:11px;padding:7px 10px;background:var(--card);min-width:0}
+.inp:focus{outline:none;border-color:var(--a)}
+.w100{width:100%}.w4{width:4.5em}.w6{width:6.5em}.w9{width:9.5em}.w12{width:13em}.w16{width:17em}
+input[type=date].inp{width:10.2em;padding:6px 6px}
+input[type=time].inp{width:7em;padding:6px 6px}
+textarea.inp{width:100%;min-height:110px;resize:vertical;line-height:1.6}
+.fld{display:block;margin:0 0 10px}
+.fld>span{display:block;font-weight:800;font-size:13px;margin-bottom:4px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 16px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 14px}
+.ck{display:inline-flex;align-items:center;gap:5px;font-weight:700;font-size:14px;cursor:pointer;white-space:nowrap}
+.ck input[type=checkbox],.ck input[type=radio]{width:18px;height:18px;accent-color:var(--a)}
+.xbtn{width:30px;height:30px;border-radius:50%;color:var(--muted);font-weight:900;flex:none}
+.xbtn:hover{background:#ffe3e7;color:var(--r)}
+.note{background:var(--a3);border-radius:14px;padding:10px 14px;font-size:14px;font-weight:700;margin:0 0 12px}
+.warnbox{background:#fff3e0;color:#8a4b00;border-radius:14px;padding:10px 14px;font-size:14px;font-weight:700;margin:0 0 12px}
+@media (prefers-color-scheme:dark){.warnbox{background:#3a2a12;color:#ffcf8a}}
+.badge{display:inline-block;font-size:11.5px;font-weight:800;border-radius:6px;padding:1px 6px;background:var(--bg);border:1px solid var(--line);color:var(--muted)}
+.badge.on{background:var(--a3);color:var(--a2);border-color:transparent}
+.tblw{overflow-x:auto;border-radius:12px;border:1px solid var(--line)}
+table.t{border-collapse:collapse;width:100%;background:var(--card)}
+.t th,.t td{border:1px solid var(--line);padding:5px 8px;font-size:14px;vertical-align:middle}
+.t th{background:var(--bg);font-size:13px;text-align:left}
+.t td.n,.t th.n{text-align:center}
+.t input.inp{padding:4px 6px;border-radius:8px}
+.empty{padding:28px 10px;text-align:center;color:var(--muted);font-weight:700}
+.stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:0 0 14px}
+.stat>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.stat b{display:block;font-size:24px;line-height:1.2}
+.stat span{font-size:12.5px;color:var(--muted);font-weight:800}
+footer{margin-top:20px;text-align:center}
+dialog{border:0;border-radius:20px;padding:0;max-width:min(640px,94vw);width:100%;background:var(--card);color:var(--text);box-shadow:0 20px 60px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(10,20,30,.45)}
+.dlg-h{padding:14px 18px;font-weight:900;font-size:17px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px}
+.dlg-b{padding:14px 18px;max-height:70vh;overflow:auto}
+.dlg-f{padding:12px 18px;border-top:1px solid var(--line);display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translate(-50%,120px);background:#1f2a30;color:#fff;padding:10px 18px;border-radius:999px;font-weight:800;transition:transform .25s;z-index:99;display:flex;gap:10px;align-items:center;max-width:92vw}
+#toast.on{transform:translate(-50%,0)}
+#toast button{color:#9ee7ff;font-weight:900}
+#print{display:none}
+@media print{
+  body{background:#fff}
+  .wrap,dialog,#toast{display:none!important}
+  #print{display:block;color:#000;font-family:"Hiragino Sans","Yu Gothic","Meiryo",sans-serif}
+}
+@media (max-width:560px){.card{padding:14px 12px}.logo{font-size:19px}}
+
+/* ===== このアプリ ===== */
+.ph{border:2px solid var(--line);border-radius:16px;padding:10px 12px;background:var(--card);break-inside:avoid;margin:0 0 9px}.ph .z{font-size:23px;font-weight:800;line-height:1.35;font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif}.ph .p{color:var(--a2);font-weight:800}.ph .k{color:var(--muted);font-size:13px;font-weight:700}.ph .m{display:flex;gap:6px;align-items:center;margin-top:5px}.lst{columns:3 270px;column-gap:10px}.st{font-size:20px;color:var(--line2)}.st.on{color:#f59e0b}
+.show{position:fixed;inset:0;z-index:50;background:#7f1d1d;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px}.show .z{font-size:clamp(44px,12vw,130px);font-weight:900;line-height:1.25;font-family:"PingFang SC","Microsoft YaHei",sans-serif}.show .p{font-size:clamp(20px,4vw,40px);font-weight:800;color:#fecaca}.show .j{font-size:clamp(16px,2.6vw,26px);opacity:.85;margin-top:10px}.show .btn{background:rgba(255,255,255,.18);color:#fff}
+.qz{text-align:center}.qz .o{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin-top:14px}.qz .o button{border:3px solid var(--line);border-radius:16px;padding:14px;font-size:19px;font-weight:800;background:var(--card)}.qz .o .ok{background:#16a34a;color:#fff;border-color:#16a34a}.qz .o .ng{background:#fecaca;color:#7f1d1d;border-color:#dc2626}
+.tn{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}.tn button{border:2px solid var(--line);border-radius:16px;padding:10px;background:var(--card);text-align:center;font-weight:800}.tn svg{width:80px;height:50px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="logo" id="logo"><div class="ic">中</div><div>キョウシツチュウゴクゴ<small>教室で使う中国語フレーズ</small></div></div>
+    <div class="hdr-r" id="hdrR"></div>
+  </header>
+  <nav class="tabs" id="tabs"></nav>
+  <main id="main"></main>
+  <footer class="small muted">データはこの端末（ブラウザ）の中だけに保存され、どこにも送信されません。ときどき「バックアップ」から書き出しを。</footer>
+</div>
+<div id="print"></div>
+<dialog id="dlg"></dialog>
+<div id="toast"><span id="toastMsg"></span><button id="toastBtn" class="hide"></button></div>
+<script>
+'use strict';
+/* ===== 共通の道具（_app-shell/base.js から入れたもの） ===== */
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const uid=()=>Math.random().toString(36).slice(2,9)+Date.now().toString(36).slice(-3);
+const clone=o=>JSON.parse(JSON.stringify(o));
+const sum=a=>a.reduce((x,y)=>x+(+y||0),0);
+const pad2=n=>String(n).padStart(2,'0');
+const WD='日月火水木金土';
+const ymd=d=>`${d.getFullYear()}-${pad2(d.getMonth()+1)}-${pad2(d.getDate())}`;
+const parseD=s=>{const [y,m,d]=String(s).split('-').map(Number);return new Date(y,(m||1)-1,d||1)};
+const jpD=s=>{if(!s)return '';const d=parseD(s);return `${d.getMonth()+1}/${d.getDate()}(${WD[d.getDay()]})`};
+let toastT;
+function toast(msg,btn,fn){const t=$('#toast');$('#toastMsg').textContent=msg;const b=$('#toastBtn');
+  if(btn){b.textContent=btn;b.classList.remove('hide');b.onclick=()=>{t.classList.remove('on');fn&&fn()}}else b.classList.add('hide');
+  t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('on'),btn?6000:2200)}
+function download(name,text,type='application/json'){const blob=text instanceof Blob?text:new Blob([text],{type:type+';charset=utf-8'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();
+  setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
+function csvCell(v){v=String(v??'');return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v}
+function downloadCSV(name,rows){download(name,'﻿'+rows.map(r=>r.map(csvCell).join(',')).join('\r\n'),'text/csv')}
+function pickFile(accept){return new Promise(res=>{const i=document.createElement('input');i.type='file';i.accept=accept||'';
+  i.onchange=()=>{const f=i.files[0];if(!f)return res(null);const r=new FileReader();r.onload=()=>res({name:f.name,text:r.result});r.readAsText(f)};i.click()})}
+/* ダイアログ：html を出して、ボタンの data-v を返す */
+function dialogOpen(title,body,buttons=[['閉じる','ghost','close']],onOpen){
+  return new Promise(res=>{const d=$('#dlg');
+    d.innerHTML=`<div class="dlg-h">${title}</div><div class="dlg-b">${body}</div><div class="dlg-f">${buttons.map(([t,c,v])=>`<button class="btn ${c}" data-v="${v}">${t}</button>`).join('')}</div>`;
+    d.onclick=e=>{const b=e.target.closest('[data-v]');if(b&&b.parentElement.classList.contains('dlg-f')){const bi=[...b.parentElement.children].indexOf(b);const v=buttons[bi]&&buttons[bi][2]!==undefined?buttons[bi][2]:b.dataset.v;const data={};$$('[name]',d).forEach(el=>data[el.name]=el.type==='checkbox'?el.checked:el.value);d.close();res({v,data})}};
+    d.oncancel=()=>res({v:'close',data:{}});
+    d.showModal();onOpen&&onOpen(d)})}
+async function confirmBox(msg,ok='OK',cls='main'){const r=await dialogOpen('確認',`<div style="white-space:pre-wrap;font-weight:700">${esc(msg)}</div>`,[['やめる','ghost','no'],[ok,cls,'yes']]);return r.v==='yes'}
+/* 印刷：#print に html を入れて印刷 */
+function printHTML(html,page='A4 portrait',margin='10mm'){
+  $('#print').innerHTML=html;let st=$('#pagecss');if(!st){st=document.createElement('style');st.id='pagecss';document.head.appendChild(st)}
+  st.textContent=`@page{size:${page};margin:${margin}}`;setTimeout(()=>window.print(),80)}
+/* 名簿の貼り付けを1行1人に（番号・タブ・カンマ区切りでもOK） */
+function parseRoster(text){return String(text||'').split(/\r?\n/).map(l=>l.trim()).filter(Boolean).map((l,i)=>{
+  const cells=l.split(/\t|,|，/).map(s=>s.trim()).filter(Boolean);let no='',name=cells[0]||'';
+  if(cells.length>=2&&/^\d+$/.test(cells[0])){no=cells[0];name=cells[1]}else{const m=l.match(/^(\d+)[\s.．、:：]+(.+)$/);if(m){no=m[1];name=m[2].trim()}}
+  return {no:no||String(i+1),name}}).filter(r=>r.name)}
+function registerSW(){if('serviceWorker'in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{})}
+
+/* バックアップ（このアプリのデータだけを書き出し・読みこみ） */
+(function(){const ft=document.querySelector('footer');if(!ft||ft.querySelector('.bk-btn'))return;
+const seg=location.pathname.split('/').filter(s=>s&&!/\.html?$/.test(s));const slug=decodeURIComponent(seg[seg.length-1]||'app');
+const mine=k=>k===slug||k.startsWith(slug+'.')||k.startsWith(slug+'-')||k.startsWith(slug+'_');
+const b=document.createElement('button');b.className='btn sm ghost bk-btn';b.textContent='💾 バックアップ';b.style.marginLeft='6px';ft.appendChild(b);
+b.onclick=async()=>{const keys=Object.keys(localStorage).filter(mine);const r=await dialogOpen('バックアップ',`<p>この端末に保存されている「${esc(document.title.split('｜')[0])}」のデータを、ファイルに書き出したり、書き出したファイルからもどしたりできます。</p><p class="small muted">いま保存されているデータ：${keys.length}件。写真など一部のアプリの画像は入りません。</p>`,[['とじる','ghost',0],['ファイルからもどす','',2],['書き出す','main',1]]);
+ if(r.v===1){const data={};keys.forEach(k=>data[k]=localStorage.getItem(k));const d=new Date();download(`${slug}_バックアップ_${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}.json`,JSON.stringify({app:slug,at:d.toISOString(),data}))}
+ if(r.v===2){const f=await pickFile('.json,application/json');if(!f)return;let o;try{o=JSON.parse(f.text)}catch(e){toast('読みこめないファイルです');return}if(!o||!o.data||(o.app&&o.app!==slug)){toast('このアプリのバックアップではありません');return}if(!await confirmBox('いまのデータをバックアップの内容に置きかえます。よろしいですか？','もどす'))return;Object.keys(localStorage).filter(mine).forEach(k=>localStorage.removeItem(k));Object.entries(o.data).forEach(([k,v])=>{if(mine(k))localStorage.setItem(k,v)});location.reload()}}})();
+
+/*ZM ぞえもんのマーク*/(function(){if(document.querySelector('.zm-badge,.zm-foot'))return;const I='data:image/webp;base64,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';const st=document.createElement('style');st.textContent='.zm-badge{margin-left:auto;display:inline-flex;align-items:center;gap:6px;padding:2px 10px 2px 2px;border:1px solid #e7e5e4;border-radius:999px;background:#fff;color:#57534e;font-size:12px;font-weight:700;white-space:nowrap;line-height:1}.zm-badge img{width:28px;height:28px;border-radius:50%;border:1px solid #d6d3d1;display:block}.zm-foot{margin-top:12px;display:flex;align-items:center;justify-content:center;gap:6px;font-size:12px;color:#78716c}.zm-foot img{width:22px;height:22px;border-radius:50%;border:1px solid #d6d3d1;display:block}.zm-badge,.zm-foot a{text-decoration:none!important;cursor:pointer}.zm-badge{color:#57534e!important}.zm-foot a{display:inline-flex;align-items:center;gap:6px;color:inherit!important;padding:6px 8px}.zm-badge:focus-visible,.zm-foot a:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}@media print{.zm-badge,.zm-foot{display:none!important}}';document.head.appendChild(st);const h=document.querySelector('header.top');if(h){const b=document.createElement('a');b.className='zm-badge';b.href='https://www.instagram.com/zoemon123/';b.target='_blank';b.rel='noopener noreferrer';b.title='ぞえもんのInstagramをひらく';b.innerHTML='<img src="'+I+'" alt="ぞえもん">ぞえもん';h.appendChild(b)}const f=document.querySelector('footer');if(f){const d=document.createElement('div');d.className='zm-foot';d.innerHTML='<a href="https://www.instagram.com/zoemon123/" target="_blank" rel="noopener noreferrer" title="ぞえもんのInstagramをひらく"><img src="'+I+'" alt=""><span>ぞえもんの先生アプリ　© 2026 zoemon-lab</span></a>';f.appendChild(d)}})();/*/ZM*/
+
+/* ===== このアプリ ===== */
+/* ===== 共通：画面の小道具（appStart・data-b のつなぎこみ・data-act） ===== */
+const APP={o:null,pd:false,pend:false,on:false};let S={};
+const addD=(k,n)=>{const d=parseD(k);d.setDate(d.getDate()+n);return ymd(d)};
+const today=()=>ymd(new Date());
+const t5=s=>{const m=String(s||'').match(/^(\d{1,2}):(\d{2})/);return m?pad2(+m[1])+':'+m[2]:''};
+const tmin=s=>{const m=String(s||'').match(/(\d{1,2}):(\d{2})/);return m?+m[1]*60+ +m[2]:null};
+const seg1=(o,k)=>o==null?undefined:k[0]==='#'?o.find(x=>x.id===k.slice(1)):o[k];
+function getP(p){return p.split('.').reduce(seg1,S)}
+function setP(p,v){const a=p.split('.');const k=a.pop();const o=a.reduce(seg1,S);if(o)o[k]=v}
+function save(){try{const t=JSON.stringify(S);if(APP.o.write)APP.o.write(t);else localStorage.setItem(APP.o.key,t)}catch(e){toast('保存できませんでした（端末の空きが足りないかもしれません）')}}
+const F=(lab,html)=>`<label class="fld"><span>${lab}</span>${html}</label>`;
+const I=(p,o={})=>`<input class="inp ${o.c??(o.t==='date'||o.t==='time'?'':'w100')}" type="${o.t||'text'}" data-b="${p}" ${o.r?'data-r="1"':''} value="${esc(o.t==='time'?t5(getP(p)):getP(p)??'')}" ${o.ph?`placeholder="${esc(o.ph)}"`:''} ${o.x||''}>`;
+const TA=(p,o={})=>`<textarea class="inp" data-b="${p}" ${o.r?'data-r="1"':''} style="min-height:${o.h||70}px" ${o.ph?`placeholder="${esc(o.ph)}"`:''}>${esc(getP(p)??'')}</textarea>`;
+const OPT=(L,v)=>L.map(x=>{const [a,b]=Array.isArray(x)?x:[x,x];return `<option value="${esc(a)}" ${String(a)===String(v??'')?'selected':''}>${esc(b)}</option>`}).join('');
+const SEL=(p,L,o={})=>`<select class="inp ${o.c||''}" data-b="${p}" ${o.n?'data-n="1"':''} ${o.r===0?'':'data-r="1"'} ${o.x||''}>${OPT(L,getP(p))}</select>`;
+const CK=(p,lab,o={})=>`<label class="ck"><input type="checkbox" data-b="${p}" ${o.r===0?'':'data-r="1"'} ${getP(p)?'checked':''}>${lab}</label>`;
+const SEG=(p,L)=>`<div class="seg">${L.map(x=>{const [a,b]=Array.isArray(x)?x:[x,x];const on=String(getP(p)??'')===String(a);return `<button data-set="${p}" data-val="${esc(a)}" class="${on?'on':''}" aria-pressed="${on}">${esc(b)}</button>`}).join('')}</div>`;
+const B=(act,lab,c='')=>`<button class="btn ${c}" data-act="${esc(act)}">${lab}</button>`;
+const X=(act,l='消す')=>`<button class="xbtn" data-act="${esc(act)}" aria-label="${l}">×</button>`;
+function render(){const o=APP.o;const ae=document.activeElement;const fk=ae&&ae!==document.body&&(ae.dataset?.b||ae.id);const ss=ae?.tagName==='TEXTAREA'||ae?.type==='text'||ae?.type==='search'?ae.selectionStart:null;
+ $('#tabs').innerHTML=(o.tabs||[]).map(([k,n])=>`<button data-tab="${k}" class="${S.tab===k?'on':''}">${n}</button>`).join('');
+ $('#main').innerHTML=(o.views[S.tab]||Object.values(o.views)[0])();
+ if(fk){const e=$$('[data-b]',$('#main')).find(x=>x.dataset.b===fk)||document.getElementById(fk);if(e&&e!==document.activeElement){e.focus({preventScroll:true});if(ss!=null)try{e.setSelectionRange(ss,ss)}catch(x){}}}
+ o.after?.()}
+/* 入力のあとの書きなおしは、ボタンを押している途中なら離すまで待つ（押したボタンが消えないように） */
+function later(){APP.pend=true;setTimeout(()=>{if(!APP.pd&&APP.pend){APP.pend=false;render()}},0)}
+function appStart(o){APP.o=o;S=o.def();try{const j=JSON.parse((o.raw!==undefined?o.raw:localStorage.getItem(o.key))||'null');if(j&&j.v===S.v)S={...S,...j}}catch(e){}
+ o.init?.();
+ if(APP.on)return render();APP.on=true;
+ document.addEventListener('pointerdown',()=>{APP.pd=true},true);['pointerup','pointercancel'].forEach(n=>document.addEventListener(n,()=>{APP.pd=false;if(APP.pend)setTimeout(()=>{if(APP.pend){APP.pend=false;render()}},20)},true));
+ document.addEventListener('click',e=>{const t=e.target;let el;
+  if(el=t.closest('[data-tab]')){S.tab=el.dataset.tab;save();render();scrollTo(0,0);return}
+  if(el=t.closest('[data-set]')){const cur=getP(el.dataset.set);setP(el.dataset.set,typeof cur==='number'?+el.dataset.val:el.dataset.val);APP.o.chg?.(el.dataset.set,el.dataset.val);save();render();return}
+  if((el=t.closest('[data-act]'))&&!el.disabled){const a=el.dataset.act.split(':');const f=APP.o.act[a[0]];if(f)f(...a.slice(1),el)}});
+ document.addEventListener('change',e=>{const t=e.target;if(t.dataset?.b){let v=t.type==='checkbox'?t.checked:t.value;if(t.type==='number'||t.type==='range'||t.dataset.n)v=v===''?'':+v;setP(t.dataset.b,v);APP.o.chg?.(t.dataset.b,v);save();if(t.dataset.r)later()}else APP.o.change?.(t,e)});
+ document.addEventListener('input',e=>APP.o.input?.(e.target,e));
+ $('#logo').onclick=()=>{S.tab=(o.tabs&&o.tabs[0]||[])[0]||S.tab;render()};
+ render();registerSW()}
+
+/* ===== 共通：読み上げ（端末の中の声だけを使う） ===== */
+if('speechSynthesis'in window)speechSynthesis.getVoices();
+function say(t,lang='ja-JP',rate=1){if(!('speechSynthesis'in window)){toast('この端末では読み上げが使えません');return null}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(String(t));u.lang=lang;u.rate=rate;const L=speechSynthesis.getVoices().filter(v=>{const l=v.lang.replace('_','-').toLowerCase(),q=lang.toLowerCase();return l===q||l.startsWith(q.slice(0,2))}).sort((a,b)=>(b.lang.replace('_','-').toLowerCase()===lang.toLowerCase())-(a.lang.replace('_','-').toLowerCase()===lang.toLowerCase()));const v=L.find(v=>v.localService);if(v)u.voice=v;else if(speechSynthesis.getVoices().length){toast('この端末には、その言葉の声が入っていません');return null}speechSynthesis.speak(u);return u}
+const sayStop=()=>{if('speechSynthesis'in window)speechSynthesis.cancel()};
+
+const CT=[['a','あいさつ','👋'],['j','授業','📖'],['s','指示','☝️'],['h','ほめる・はげます','🌟'],['q','子どもが使う','🙋'],['n','保健室・安全','🏥'],['p','保護者と','🤝'],['x','交流','🎎'],['m','街・生活','🏙️']];
+/* 分類|日本語|中文|拼音|カタカナのめやす */
+const D=`a|おはようございます|早上好|zǎo shang hǎo|ザオ シャン ハオ
+a|みなさん、おはよう|同学们早|tóng xué men zǎo|トン シュエ メン ザオ
+a|こんにちは|你好|nǐ hǎo|ニー ハオ
+a|みなさん、こんにちは|大家好|dà jiā hǎo|ダー ジア ハオ
+a|こんにちは（先生に）|老师好|lǎo shī hǎo|ラオ シー ハオ
+a|さようなら|再见|zài jiàn|ザイ ジエン
+a|またあした|明天见|míng tiān jiàn|ミン ティエン ジエン
+a|ありがとう|谢谢|xiè xie|シエ シエ
+a|どういたしまして|不客气|bú kè qi|ブー クー チ
+a|ごめんなさい|对不起|duì bu qǐ|ドゥイ ブ チー
+a|だいじょうぶです（気にしないで）|没关系|méi guān xi|メイ グアン シ
+a|よい週末を|周末愉快|zhōu mò yú kuài|ジョウ モー ユー クアイ
+a|私は○○先生です|我是○○老师|wǒ shì … lǎo shī|ウォー シー … ラオ シー
+a|お名前は？|你叫什么名字？|nǐ jiào shén me míng zi|ニー ジアオ シェン マ ミン ズ
+j|授業を始めます|现在开始上课|xiàn zài kāi shǐ shàng kè|シエン ザイ カイ シー シャン クー
+j|授業を終わります|下课|xià kè|シア クー
+j|教科書の○ページを開いて|请翻到第○页|qǐng fān dào dì … yè|チン ファン ダオ ディー … イエ
+j|黒板を見てください|请看黑板|qǐng kàn hēi bǎn|チン カン ヘイ バン
+j|聞いてください|请听|qǐng tīng|チン ティン
+j|読んでください|请读|qǐng dú|チン ドゥー
+j|私のあとに続けて読んで|请跟我读|qǐng gēn wǒ dú|チン ゲン ウォー ドゥー
+j|書いてください|请写下来|qǐng xiě xià lái|チン シエ シア ライ
+j|わかりましたか？|明白了吗？|míng bai le ma|ミン バイ ラ マ
+j|わかる人は手をあげて|知道的同学请举手|zhī dào de tóng xué qǐng jǔ shǒu|ジー ダオ ダ トン シュエ チン ジュー ショウ
+j|もう一度言います|我再说一遍|wǒ zài shuō yí biàn|ウォー ザイ シュオ イー ビエン
+j|となりの人と話し合って|请和旁边的同学讨论|qǐng hé páng biān de tóng xué tǎo lùn|チン フー パン ビエン ダ トン シュエ タオ ルン
+j|グループになって|请分组|qǐng fēn zǔ|チン フェン ズー
+j|あと5分です|还有五分钟|hái yǒu wǔ fēn zhōng|ハイ ヨウ ウー フェン ジョン
+j|宿題は○ページです|作业是第○页|zuò yè shì dì … yè|ズオ イエ シー ディー … イエ
+j|これは何ですか？|这是什么？|zhè shì shén me|ジョー シー シェン マ
+s|座ってください|请坐|qǐng zuò|チン ズオ
+s|立ってください|请站起来|qǐng zhàn qǐ lái|チン ジャン チー ライ
+s|静かにしてください|请安静|qǐng ān jìng|チン アン ジン
+s|こちらに来てください|请过来|qǐng guò lái|チン グオ ライ
+s|ならんでください|请排队|qǐng pái duì|チン パイ ドゥイ
+s|少し待ってください|请等一下|qǐng děng yí xià|チン デン イー シア
+s|走らないで|请不要跑|qǐng bú yào pǎo|チン ブー ヤオ パオ
+s|片づけてください|请收拾好|qǐng shōu shi hǎo|チン ショウ シ ハオ
+s|出してください（宿題など）|请交上来|qǐng jiāo shàng lái|チン ジアオ シャン ライ
+s|名前を書いてください|请写上名字|qǐng xiě shàng míng zi|チン シエ シャン ミン ズ
+s|手を洗ってください|请洗手|qǐng xǐ shǒu|チン シー ショウ
+s|気をつけて|小心|xiǎo xīn|シアオ シン
+h|とてもよくできました|做得很好|zuò de hěn hǎo|ズオ ダ ヘン ハオ
+h|すばらしい！|太棒了！|tài bàng le|タイ バン ラ
+h|正解です|答对了|dá duì le|ダー ドゥイ ラ
+h|おしい！|差一点！|chà yì diǎn|チャー イー ディエン
+h|よくがんばったね|你很努力|nǐ hěn nǔ lì|ニー ヘン ヌー リー
+h|がんばれ！|加油！|jiā yóu|ジア ヨウ
+h|だいじょうぶ、ゆっくりでいいよ|没关系，慢慢来|méi guān xi, màn màn lái|メイ グアン シ、マン マン ライ
+h|まちがえてもいいよ|说错了也没关系|shuō cuò le yě méi guān xi|シュオ ツオ ラ イエ メイ グアン シ
+h|前よりうまくなったね|比以前进步了|bǐ yǐ qián jìn bù le|ビー イー チエン ジン ブー ラ
+h|手伝ってくれてありがとう|谢谢你帮忙|xiè xie nǐ bāng máng|シエ シエ ニー バン マン
+q|わかりません|我不明白|wǒ bù míng bai|ウォー ブー ミン バイ
+q|もう一度言ってください|请再说一遍|qǐng zài shuō yí biàn|チン ザイ シュオ イー ビエン
+q|ゆっくり話してください|请说慢一点|qǐng shuō màn yì diǎn|チン シュオ マン イー ディエン
+q|質問があります|我有问题|wǒ yǒu wèn tí|ウォー ヨウ ウェン ティー
+q|トイレに行ってもいいですか|我可以去洗手间吗？|wǒ kě yǐ qù xǐ shǒu jiān ma|ウォー クー イー チュー シー ショウ ジエン マ
+q|終わりました|我做完了|wǒ zuò wán le|ウォー ズオ ワン ラ
+q|貸してください|可以借我一下吗？|kě yǐ jiè wǒ yí xià ma|クー イー ジエ ウォー イー シア マ
+q|忘れました|我忘带了|wǒ wàng dài le|ウォー ワン ダイ ラ
+q|いっしょに遊ぼう|一起玩吧|yì qǐ wán ba|イー チー ワン バ
+q|手伝ってください|请帮帮我|qǐng bāng bang wǒ|チン バン バン ウォー
+n|どこが痛い？|哪里疼？|nǎ lǐ téng|ナー リー トン
+n|頭が痛い|头疼|tóu téng|トウ トン
+n|おなかが痛い|肚子疼|dù zi téng|ドゥー ズ トン
+n|熱があります|发烧了|fā shāo le|ファー シャオ ラ
+n|気持ちが悪い|恶心|ě xin|アー シン
+n|保健室へ行きましょう|我们去医务室吧|wǒ men qù yī wù shì ba|ウォー メン チュー イー ウー シー バ
+n|体温をはかります|量一下体温|liáng yí xià tǐ wēn|リアン イー シア ティー ウェン
+n|アレルギーはありますか|你对什么过敏吗？|nǐ duì shén me guò mǐn ma|ニー ドゥイ シェン マ グオ ミン マ
+n|水を飲んで|喝点水|hē diǎn shuǐ|ホー ディエン シュイ
+n|落ち着いて、ついてきて|别慌，跟我来|bié huāng, gēn wǒ lái|ビエ ホアン、ゲン ウォー ライ
+n|助けて！|救命！|jiù mìng|ジウ ミン
+n|救急車を呼んでください|请叫救护车|qǐng jiào jiù hù chē|チン ジアオ ジウ フー チョー
+p|はじめまして、担任の○○です|您好，我是班主任○○|nín hǎo, wǒ shì bān zhǔ rèn …|ニン ハオ、ウォー シー バン ジュー レン …
+p|お越しくださりありがとうございます|感谢您的到来|gǎn xiè nín de dào lái|ガン シエ ニン ダ ダオ ライ
+p|○○さんのことでお話があります|我想谈谈○○的情况|wǒ xiǎng tán tan … de qíng kuàng|ウォー シアン タン タン … ダ チン クアン
+p|学校でがんばっています|他在学校很努力|tā zài xué xiào hěn nǔ lì|ター ザイ シュエ シアオ ヘン ヌー リー
+p|心配なことはありますか|您有什么担心的事吗？|nín yǒu shén me dān xīn de shì ma|ニン ヨウ シェン マ ダン シン ダ シー マ
+p|迎えに来ていただけますか|您能来接他吗？|nín néng lái jiē tā ma|ニン ナン ライ ジエ ター マ
+p|通訳を呼びます|我去找翻译|wǒ qù zhǎo fān yì|ウォー チュー ジャオ ファン イー
+p|ここに署名してください|请在这里签名|qǐng zài zhè lǐ qiān míng|チン ザイ ジョー リー チエン ミン
+p|あした持たせてください|请明天让他带来|qǐng míng tiān ràng tā dài lái|チン ミン ティエン ラン ター ダイ ライ
+p|これからもよろしくお願いします|今后请多多关照|jīn hòu qǐng duō duō guān zhào|ジン ホウ チン ドゥオ ドゥオ グアン ジャオ
+x|日本から来ました|我们来自日本|wǒ men lái zì rì běn|ウォー メン ライ ズー リー ベン
+x|会えてうれしいです|很高兴认识你|hěn gāo xìng rèn shi nǐ|ヘン ガオ シン レン シ ニー
+x|ようこそ！|欢迎！|huān yíng|ホアン イン
+x|友だちになろう|我们做朋友吧|wǒ men zuò péng you ba|ウォー メン ズオ ポン ヨウ バ
+x|何が好き？|你喜欢什么？|nǐ xǐ huan shén me|ニー シー ホアン シェン マ
+x|何歳ですか？|你几岁？|nǐ jǐ suì|ニー ジー スイ
+x|これは日本の遊びです|这是日本的游戏|zhè shì rì běn de yóu xì|ジョー シー リー ベン ダ ヨウ シー
+x|いっしょにやってみよう|一起试试吧|yì qǐ shì shi ba|イー チー シー シ バ
+x|写真をとってもいい？|可以拍照吗？|kě yǐ pāi zhào ma|クー イー パイ ジャオ マ
+x|とても楽しかったです|我今天很开心|wǒ jīn tiān hěn kāi xīn|ウォー ジン ティエン ヘン カイ シン
+m|これをください|我要这个|wǒ yào zhè ge|ウォー ヤオ ジョー ガ
+m|いくらですか|多少钱？|duō shao qián|ドゥオ シャオ チエン
+m|ここへ行きたいです|我想去这里|wǒ xiǎng qù zhè lǐ|ウォー シアン チュー ジョー リー
+m|ここで止めてください|请在这里停车|qǐng zài zhè lǐ tíng chē|チン ザイ ジョー リー ティン チョー
+m|辛くしないでください|请不要放辣|qǐng bú yào fàng là|チン ブー ヤオ ファン ラー
+m|中国語が少しだけ話せます|我会说一点中文|wǒ huì shuō yì diǎn zhōng wén|ウォー ホイ シュオ イー ディエン ジョン ウェン
+m|聞いてもわかりません|我听不懂|wǒ tīng bu dǒng|ウォー ティン ブ ドン
+m|書いてもらえますか|可以写下来吗？|kě yǐ xiě xià lái ma|クー イー シエ シア ライ マ
+m|道に迷いました|我迷路了|wǒ mí lù le|ウォー ミー ルー ラ
+m|近くにトイレはありますか|附近有洗手间吗？|fù jìn yǒu xǐ shǒu jiān ma|フー ジン ヨウ シー ショウ ジエン マ`.split('\n').map((l,i)=>{const a=l.split('|');return {id:'d'+i,c:a[0],j:a[1],z:a[2],p:a[3],k:a[4]}});
+const def=()=>({v:1,tab:'li',c:'',q:'',fav:[],my:[],kn:true,sp:.8,fo:false,qn:{},qm:'l'});
+const all=()=>D.concat(S.my);const ct=k=>CT.find(c=>c[0]===k);
+const sz=(t)=>say(t.replace(/○○|○/g,''),'zh-CN',S.sp);
+let SH=null,Q=null;
+const plain=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const flt=()=>{const q=S.q.trim().toLowerCase();const n=plain(q).replace(/\s/g,'');return all().filter(x=>(!S.c||x.c===S.c)&&(!S.fo||S.fav.includes(x.id))&&(!q||x.j.includes(S.q.trim())||x.z.includes(S.q.trim())||(n&&plain(x.p).replace(/\s/g,'').includes(n))||x.k.replace(/\s/g,'').includes(q.replace(/\s/g,''))))};
+const card=x=>`<div class="ph"><div class="small b">${esc(x.j)}</div><div class="z" lang="zh-CN">${esc(x.z)}</div><div class="p">${esc(x.p)}</div>${S.kn?`<div class="k">${esc(x.k)}</div>`:''}<div class="m">${B('sy:'+x.id,'🔊','sm')}${B('sh:'+x.id,'大きく見せる','sm ghost')}<span style="margin-left:auto"></span>${x.me?X('md:'+x.id):''}<button class="st ${S.fav.includes(x.id)?'on':''}" data-act="fv:${x.id}" aria-label="お気に入り">★</button></div></div>`;
+const TN=[['mā','妈','お母さん','第1声：高いまま、のばす','M6 12 H74'],['má','麻','あさ（植物）','第2声：下から上へ。「ええ？」と聞き返すように','M10 42 L70 8'],['mǎ','马','うま','第3声：低くおさえる','M6 20 Q36 60 74 22'],['mà','骂','しかる','第4声：上から下へ、するどく。「あーあ」とがっかりするように','M10 8 L70 44']];
+function newQ(){const P=all().filter(x=>!S.c||x.c===S.c);const W=P.map(x=>1/(1+(S.qn[x.id]||0)));let r=Math.random()*sum(W),i=0;while(r>W[i]&&i<P.length-1){r-=W[i];i++}const a=P[i];const O=[a];const R=P.length>=4?P:all();while(O.length<4){const b=R[Math.random()*R.length|0];if(!O.some(x=>x.z===b.z))O.push(b)}Q={a,O:O.sort(()=>Math.random()-.5),p:null};render();if(S.qm==='l')sz(a.z)}
+const VIEWS={li(){if(SH)return `<div class="show"><div class="z" lang="zh-CN">${esc(SH.z)}</div><div class="p">${esc(SH.p)}</div><div class="j">${esc(SH.j)}</div><div class="row" style="margin-top:26px">${B('sy:'+SH.id,'🔊 もう一度')}${B('sx','とじる')}</div></div>`;const L=flt();return `<div class="card"><div class="row">${I('q',{ph:'日本語・中国語・ピンインでさがす',c:'w16',r:1})}${CK('fo','★だけ')}${CK('kn','カタカナ')}<label class="ck">声 ${SEL('sp',[[.6,'ゆっくり'],[.8,'ふつう'],[1,'はやい']],{n:1})}</label><span style="margin-left:auto"></span>${B('add','＋ 自分の言葉','sm')}</div><div class="chips" style="margin-top:8px"><button class="chip sm ${S.c?'':'on'}" data-set="c" data-val="">ぜんぶ</button>${CT.map(c=>`<button class="chip sm ${S.c===c[0]?'on':''}" data-set="c" data-val="${c[0]}">${c[2]} ${c[1]}</button>`).join('')}</div></div><div class="lst">${L.map(card).join('')||'<div class="empty">見つかりません</div>'}</div>`},
+ qz(){const ok=Object.values(S.qn).filter(n=>n>=2).length;return `<div class="card"><h2>練習 <span class="sub">2回以上正解 ${ok}/${all().length}</span><span class="r">${SEG('qm',[['l','聞いて選ぶ'],['z','読んで選ぶ'],['j','日本語から選ぶ']])}</span></h2><div class="chips"><button class="chip sm ${S.c?'':'on'}" data-set="c" data-val="">ぜんぶ</button>${CT.map(c=>`<button class="chip sm ${S.c===c[0]?'on':''}" data-set="c" data-val="${c[0]}">${c[2]} ${c[1]}</button>`).join('')}</div></div><div class="card qz">${!Q?B('nq','はじめる','main'):`${S.qm==='l'?`<div style="font-size:60px">🔊</div>${B('sy:'+Q.a.id,'もう一度聞く','')}`:S.qm==='z'?`<div style="font-size:38px;font-weight:900" lang="zh-CN">${esc(Q.a.z)}</div>`:`<div style="font-size:26px;font-weight:900">${esc(Q.a.j)}</div>`}<div class="o">${Q.O.map((x,i)=>`<button data-act="an:${i}" class="${Q.p==null?'':x===Q.a?'ok':i===Q.p?'ng':''}" ${S.qm==='j'?'lang="zh-CN"':''}>${esc(S.qm==='j'?x.z:x.j)}</button>`).join('')}</div>${Q.p!=null?`<div style="margin-top:14px"><b style="font-size:24px" lang="zh-CN">${esc(Q.a.z)}</b>　<span style="color:var(--a2);font-weight:800">${esc(Q.a.p)}</span>　${esc(Q.a.k)}<br>${esc(Q.a.j)}</div><div style="margin-top:10px">${B('nq','次へ','main')}</div>`:''}`}</div>`},
+ tn(){return `<div class="card"><h2>4つの声の高さ（声調）</h2><p class="small">中国語は、音の高さが変わると意味も変わります。まず「マー」の4つを聞きくらべてください。</p><div class="tn">${TN.map((t,i)=>`<button data-act="ts:${i}"><svg viewBox="0 0 80 50"><path d="${t[4]}" fill="none" stroke="var(--a)" stroke-width="6" stroke-linecap="round"/></svg><div style="font-size:26px">${t[0]} <span lang="zh-CN">${t[1]}</span></div><div class="small">${t[2]}</div><div class="small muted">${t[3]}</div></button>`).join('')}</div></div><div class="card"><h2>読み方のこつ</h2><ul style="margin:0;padding-left:1.3em;line-height:2"><li><b>zh ch sh r</b>：舌先を少しそらせて言う（ジ・チ・シ・リに近い音）</li><li><b>j q x</b>：口を横に引いて、ジ・チ・シ</li><li><b>p t k q</b>は息を強く出す。<b>b d g j</b>は息を出さない（にごらせるのではない）</li><li><b>-n</b> は「案内」のン、<b>-ng</b> は「案外」のン</li><li><b>3声＋3声</b>は、前が2声に変わる：你好 nǐ hǎo → ní hǎo</li></ul><p class="small muted">カタカナはめやすです。読み上げの声を聞いて、まねするのがいちばん近道です。この端末に中国語の声がないときは、端末の設定の「読み上げ」から中国語を足してください。</p></div>`},
+ pr(){const L=S.fo?all().filter(x=>S.fav.includes(x.id)):flt();return `<div class="card"><h2>紙にする</h2><p>いまの選び方：<b>${S.c?ct(S.c)[1]:'ぜんぶ'}${S.fo?'・★だけ':''}（${L.length}文）</b></p><div class="chips"><button class="chip sm ${S.c?'':'on'}" data-set="c" data-val="">ぜんぶ</button>${CT.map(c=>`<button class="chip sm ${S.c===c[0]?'on':''}" data-set="c" data-val="${c[0]}">${c[1]}</button>`).join('')}</div><div class="row" style="margin-top:10px">${CK('fo','★だけ')}${CK('kn','カタカナも')}</div><div class="row" style="margin-top:12px">${B('pl','一覧表を印刷','main')}${B('pc','カード（8まい）を印刷','')}</div></div>`}};
+const ACT={sy(id){const x=all().find(x=>x.id===id);sz(x.z)},sh(id){SH=all().find(x=>x.id===id);S.tab='li';render();sz(SH.z)},sx(){SH=null;sayStop();render()},fv(id){S.fav=S.fav.includes(id)?S.fav.filter(x=>x!==id):[...S.fav,id];save();render()},nq(){newQ()},an(i){if(Q.p!=null)return;Q.p=+i;const ok=Q.O[i]===Q.a;S.qn[Q.a.id]=ok?(S.qn[Q.a.id]||0)+1:0;save();render();if(S.qm!=='l')sz(Q.a.z);toast(ok?'正解！ 答对了！':'おしい！ 差一点！')},ts(i){say(TN[i][1],'zh-CN',.6)},
+ async add(){const {v,data}=await dialogOpen('自分の言葉を足す',`<select class="inp" name="c">${OPT(CT.map(c=>[c[0],c[1]]),S.c||'a')}</select><input class="inp w100" name="j" placeholder="日本語" style="margin-top:8px"><input class="inp w100" name="z" placeholder="中国語" style="margin-top:8px" lang="zh-CN"><input class="inp w100" name="p" placeholder="ピンイン" style="margin-top:8px"><input class="inp w100" name="k" placeholder="カタカナのめやす" style="margin-top:8px">`,[['やめる','ghost','close'],['足す','main','ok']]);if(v!=='ok'||!data.z.trim()||!data.j.trim())return;const x={id:'m'+uid(),me:1,c:data.c,j:data.j.trim(),z:data.z.trim(),p:data.p.trim(),k:data.k.trim()};S.my.push(x);S.fav.push(x.id);save();render()},md(id){const i=S.my.findIndex(x=>x.id===id),o=S.my.splice(i,1)[0];save();render();toast('消しました','もどす',()=>{S.my.splice(i,0,o);save();render()})},
+ pl(){const L=flt();if(!L.length)return toast('ありません');const b='border:.2mm solid #999;padding:1.3mm 2mm';printHTML(`<h2 style="margin:0 0 2mm">教室の中国語</h2><table style="width:100%;border-collapse:collapse;font-size:10.5pt">${CT.map(c=>{const l=L.filter(x=>x.c===c[0]);return l.length?`<tr><td colspan="3" style="${b};background:#fee2e2;font-weight:800;-webkit-print-color-adjust:exact;print-color-adjust:exact">${c[1]}</td></tr>${l.map(x=>`<tr style="break-inside:avoid"><td style="${b};width:34%">${esc(x.j)}</td><td style="${b};font-size:13pt;font-weight:700;font-family:'PingFang SC','Microsoft YaHei',sans-serif" lang="zh-CN">${esc(x.z)}</td><td style="${b};width:38%">${esc(x.p)}${S.kn?`<br><span style="font-size:8pt;color:#555">${esc(x.k)}</span>`:''}</td></tr>`).join('')}`:''}).join('')}</table>`,'A4 portrait','12mm')},
+ pc(){const L=flt();if(!L.length)return toast('ありません');printHTML(`<div style="display:grid;grid-template-columns:1fr 1fr">${L.map(x=>`<div style="height:67mm;border:.2mm dashed #999;padding:4mm;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;text-align:center;break-inside:avoid"><div style="font-size:11pt">${esc(x.j)}</div><div style="font-size:${x.z.length>9?19:26}pt;font-weight:800;line-height:1.35;font-family:'PingFang SC','Microsoft YaHei',sans-serif" lang="zh-CN">${esc(x.z)}</div><div style="font-size:12pt">${esc(x.p)}</div>${S.kn?`<div style="font-size:9pt;color:#555">${esc(x.k)}</div>`:''}</div>`).join('')}</div>`,'A4 portrait','10mm')},demo(){S.fav=['d2','d22','d42','d52','d63'];save();render()}};
+appStart({key:'kyoushitsu-chuugokugo.v1',def,tabs:[['li','フレーズ'],['qz','練習'],['tn','声の高さ'],['pr','印刷']],views:VIEWS,act:ACT,init(){S.tab='li';S.q=''},chg(k){if(k==='c'||k==='qm')Q=null}});
+</script>
+</body>
+</html>
